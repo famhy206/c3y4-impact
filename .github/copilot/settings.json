@@ -1,0 +1,13 @@
+{
+ "extraKnownMarketplaces": {
+  "c3y4-impactmkt": {
+   "source": {
+    "source": "github",
+    "repo": "ngonhuy-researcher/c3y4-impactmkt"
+   }
+  }
+ },
+ "enabledPlugins": {
+  "c3y4-impact@c3y4-impactmkt": true
+ }
+}
